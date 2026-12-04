@@ -1,9 +1,4 @@
-# Warehouse Management System — CASE 11
 
-SQL және деректер қорын басқару пәнінің қорытынды емтихан жобасы. Студент: **Студенттің аты-жөні**.
-
-## Құрылым
-```
 warehouse-management-system/
 ├── README.md
 ├── docs/            project_brief.md, database_documentation.md, erd.png, final_report.pdf
